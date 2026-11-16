@@ -51,7 +51,7 @@ export const SKILLS: Skill[] = [
     label: "Next.js",
     description: "Des pages rapides, optimisées pour le référencement.",
     details: [
-      "Next.js s'est mon petit bébé. C'est avec lui que je pose la plupart des bases de mes sites : rendu rapide, SEO soigné et de bonnes performances par défaut, pour que votre site se charge vite et se fasse trouver sur Google.",
+      "Next.js, c'est mon petit bébé. C'est avec lui que je pose la plupart des bases de mes sites : rendu rapide, SEO soigné et de bonnes performances par défaut, pour que votre site se charge vite et se fasse trouver sur Google.",
       "Pourquoi c'est important selon moi : un site magnifique que personne ne trouve ou qui met dix secondes à charger ne sert à rien. La technique doit rester invisible, au service de l'histoire.",
     ],
   },
