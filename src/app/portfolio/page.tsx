@@ -6,7 +6,7 @@ import Skills from "@/app/portfolio/_sections/Skills";
 export const metadata: Metadata = {
   title: "Portfolio | Sites web réalisés sur mesure",
   description:
-    "Portfolio Fablioo : découvrez une sélection de projets digitaux réalisés pour des vrais clients.",
+    "Portfolio Fablioo : découvrez une sélection de projets digitaux réalisés pour de vrais clients.",
   alternates: {
     canonical: "/portfolio",
   },

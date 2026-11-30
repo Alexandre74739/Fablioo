@@ -86,7 +86,7 @@ export default function Prologue({
               <Reveal delay={0.6}>
                 <div className="mt-6 flex flex-wrap items-center gap-6 md:mt-10">
                   <Button
-                    content="Je prend rendez-vous"
+                    content="Je prends rendez-vous"
                     href="/contact"
                     style="primary"
                   />

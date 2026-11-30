@@ -79,9 +79,9 @@ export default function MentionsLegales() {
 
       <p>
         Pour toute question relative à ce site, ses données ou son
-        fonctionnement, consultez notre{" "}
-        <a href="/confidentialite">politique de confidentialité</a> et notre{" "}
-        <a href="/cookies">politique de cookies</a>, ou contactez-nous via le{" "}
+        fonctionnement, consultez ma{" "}
+        <a href="/confidentialite">politique de confidentialité</a> et ma{" "}
+        <a href="/cookies">politique de cookies</a>, ou contactez-moi via le{" "}
         <a href="/contact">formulaire de contact</a>.
       </p>
     </LegalLayout>

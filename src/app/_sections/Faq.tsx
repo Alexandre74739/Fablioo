@@ -93,7 +93,7 @@ export default function Faq() {
                 Page par page, les réponses à vos questions
               </h2>
               <p className="mt-4 text-lg text-encre/80 md:text-xl">
-                Avant de tourner la page, voici les questions qu’on nous pose le
+                Avant de tourner la page, voici les questions qu’on me pose le
                 plus souvent : délais, budget, design et accompagnement après la
                 mise en ligne. De quoi avancer sereinement, avec des réponses
                 claires.

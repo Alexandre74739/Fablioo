@@ -4,7 +4,7 @@ export const SKILLS: Skill[] = [
   {
     id: "tailwind",
     label: "Tailwind CSS",
-    description: "Un design cousu main, cohérent à l'écran près.",
+    description: "Le CSS de la plupart de mes projets, ce site compris.",
     details: [
       "Tailwind me permet de construire des interfaces sur-mesure sans jamais sacrifier la cohérence : espacements, couleurs et typographies restent alignés du premier écran au dernier, même quand le projet grandit.",
       "Pourquoi c'est important selon moi : un design cohérent inspire confiance dès la première visite. C'est souvent ce qui distingue un site artisanal d'un site qui a l'air fait à la va-vite.",
@@ -13,7 +13,7 @@ export const SKILLS: Skill[] = [
   {
     id: "java",
     label: "Java",
-    description: "Une rigueur héritée de la programmation orientée objet.",
+    description: "Mes bases en programmation orientée objet.",
     details: [
       "Mes bases en Java m'ont appris à structurer un projet avant d'écrire la moindre ligne : penser en objets, anticiper les cas limites et garder un code lisible, même sur des logiques complexes.",
       "Pourquoi c'est important selon moi : cette rigueur se retrouve dans tout ce que je construis aujourd'hui, même sur des projets plus légers. Un socle solide évite bien des mauvaises surprises plus tard.",
@@ -22,7 +22,7 @@ export const SKILLS: Skill[] = [
   {
     id: "linux",
     label: "Linux",
-    description: "Un environnement fiable, du serveur au déploiement.",
+    description: "Ligne de commande, serveurs, déploiement et monitoring.",
     details: [
       "Je suis à l'aise en ligne de commande et sur serveur Linux, du déploiement au monitoring. De quoi garder la main sur l'hébergement de votre site plutôt que de dépendre d'une boîte noire.",
       "Pourquoi c'est important selon moi : comprendre ce qui se passe sous le capot me permet de réagir vite en cas de problème, et de vous expliquer clairement ce qui se passe, sans jargon inutile.",
@@ -31,7 +31,7 @@ export const SKILLS: Skill[] = [
   {
     id: "framer",
     label: "Framer Motion",
-    description: "Des animations qui donnent vie à votre histoire.",
+    description: "Les animations et transitions de mes sites.",
     details: [
       "Framer Motion habille vos pages d'animations et de transitions fluides. Rien de gratuit : chaque mouvement guide le regard et donne envie de continuer à faire défiler la page.",
       "Pourquoi c'est important selon moi : une belle animation n'est jamais décorative pour moi, elle raconte quelque chose. C'est ce qui transforme un site qu'on visite en une histoire qu'on vit.",
@@ -40,7 +40,7 @@ export const SKILLS: Skill[] = [
   {
     id: "github",
     label: "GitHub",
-    description: "Un historique clair, des retours en arrière possibles.",
+    description: "Le versionnage et l'historique de chaque projet.",
     details: [
       "Chaque évolution de votre site est versionnée et documentée sur GitHub. En cas de pépin, on peut toujours revenir en arrière : rien n'est jamais perdu.",
       "Pourquoi c'est important selon moi : je préfère un filet de sécurité qu'on n'utilise jamais plutôt qu'aucun filet du tout le jour où on en a besoin.",
@@ -49,7 +49,7 @@ export const SKILLS: Skill[] = [
   {
     id: "nextjs",
     label: "Next.js",
-    description: "Des pages rapides, optimisées pour le référencement.",
+    description: "Le framework de la plupart de mes sites, dont celui-ci.",
     details: [
       "Next.js, c'est mon petit bébé. C'est avec lui que je pose la plupart des bases de mes sites : rendu rapide, SEO soigné et de bonnes performances par défaut, pour que votre site se charge vite et se fasse trouver sur Google.",
       "Pourquoi c'est important selon moi : un site magnifique que personne ne trouve ou qui met dix secondes à charger ne sert à rien. La technique doit rester invisible, au service de l'histoire.",
@@ -58,7 +58,7 @@ export const SKILLS: Skill[] = [
   {
     id: "react",
     label: "React",
-    description: "Des interfaces vivantes qui réagissent à chaque geste.",
+    description: "Des interfaces découpées en composants réutilisables.",
     details: [
       "React permet de construire des interfaces découpées en composants réutilisables, réactives et faciles à faire évoluer au fil de vos nouvelles envies.",
       "Pourquoi c'est important selon moi : votre site n'est jamais vraiment 'fini'. Cette souplesse me permet d'ajouter un nouveau chapitre à votre histoire sans devoir tout réécrire. Pas mal non ?",
@@ -67,7 +67,7 @@ export const SKILLS: Skill[] = [
   {
     id: "nuxt",
     label: "Nuxt",
-    description: "Des sites Vue.js rapides et bien référencés.",
+    description: "L'équivalent de Next.js côté Vue.js.",
     details: [
       "Nuxt est l'équivalent de Next.js dans l'univers Vue.js : rendu côté serveur, pages rapides et SEO soigné, avec une approche plus douce qui convient parfaitement à certains projets.",
       "Pourquoi c'est important selon moi : je ne veux pas imposer un outil par habitude. Si votre projet ou votre équipe vit déjà dans l'écosystème Vue, je m'y adapte plutôt que de tout reconstruire.",
@@ -76,7 +76,7 @@ export const SKILLS: Skill[] = [
   {
     id: "php",
     label: "PHP",
-    description: "Le langage qui fait tourner une grande partie du web.",
+    description: "Pour reprendre ou faire évoluer un site existant.",
     details: [
       "PHP propulse une immense partie des sites en ligne, de WordPress aux applications métier. Je sais le lire, le maintenir et le faire évoluer, que ce soit pour un nouveau projet ou pour reprendre un existant.",
       "Pourquoi c'est important selon moi : beaucoup de sites reposent déjà sur PHP. Savoir travailler avec, c'est pouvoir améliorer votre site actuel sans vous obliger à repartir de zéro.",
@@ -85,7 +85,7 @@ export const SKILLS: Skill[] = [
   {
     id: "symfony",
     label: "Symfony",
-    description: "Un back-end solide pour les projets ambitieux.",
+    description: "Back-offices, API et plateformes PHP sur mesure.",
     details: [
       "Symfony structure les applications PHP autour de bonnes pratiques éprouvées : routes claires, sécurité intégrée et code organisé, idéal pour des back-offices, des API ou des plateformes sur mesure.",
       "Pourquoi c'est important selon moi : quand un projet prend de l'ampleur, un cadre robuste fait toute la différence. Il permet d'ajouter des fonctionnalités sans que l'ensemble devienne fragile.",
@@ -94,7 +94,7 @@ export const SKILLS: Skill[] = [
   {
     id: "typescript",
     label: "TypeScript",
-    description: "Un code fiable, sans mauvaise surprise.",
+    description: "Du JavaScript typé, vérifié avant de s'exécuter.",
     details: [
       "TypeScript vérifie mon code avant même qu'il ne s'exécute. Moins d'erreurs qui passent inaperçues, un développement plus serein et un site plus stable pour vous.",
       "Pourquoi c'est important selon moi : je préfère passer un peu plus de temps à bien poser les fondations que de découvrir un bug en production, devant vous.",
@@ -103,7 +103,7 @@ export const SKILLS: Skill[] = [
   {
     id: "supabase",
     label: "Supabase",
-    description: "Une base de données prête à grandir avec vous.",
+    description: "Base de données, comptes utilisateurs et stockage.",
     details: [
       "Supabase gère base de données, authentification et stockage sans complexité inutile. Idéal pour des projets qui ont besoin de comptes utilisateurs ou de contenu dynamique.",
       "Pourquoi c'est important selon moi : votre projet doit pouvoir grandir sans qu'on soit obligé de tout reconstruire dès que vos besoins évoluent.",
@@ -112,7 +112,7 @@ export const SKILLS: Skill[] = [
   {
     id: "sass",
     label: "Sass",
-    description: "Des styles organisés, faciles à maintenir dans le temps.",
+    description: "Des feuilles de style structurées, quand le projet le demande.",
     details: [
       "Sur les projets qui le demandent, Sass structure les feuilles de style en composants clairs et réutilisables, pour un site plus simple à faire évoluer dans la durée.",
       "Pourquoi c'est important selon moi : un code de style organisé aujourd'hui, c'est un site qu'on peut faire évoluer sereinement dans deux ans, sans tout casser.",
@@ -121,7 +121,7 @@ export const SKILLS: Skill[] = [
   {
     id: "wordpress",
     label: "WordPress",
-    description: "Un site que vous pouvez faire vivre vous-même.",
+    description: "Quand vous voulez gérer vos contenus vous-même.",
     details: [
       "Quand l'autonomie de contenu prime sur le sur-mesure, WordPress vous laisse la main : vous mettez à jour vos textes, vos images et vos articles sans avoir besoin de moi à chaque fois.",
       "Pourquoi c'est important selon moi : je ne crois pas au sur-mesure à tout prix. Parfois, la meilleure solution est celle qui vous rend le plus autonome.",
@@ -130,7 +130,7 @@ export const SKILLS: Skill[] = [
   {
     id: "sql",
     label: "SQL",
-    description: "Des données bien rangées et faciles à retrouver.",
+    description: "Tables et requêtes sur PostgreSQL ou MySQL.",
     details: [
       "SQL est le langage des bases de données relationnelles comme PostgreSQL ou MySQL. Je conçois des tables bien pensées et des requêtes efficaces, pour que vos données restent cohérentes et s'affichent rapidement.",
       "Pourquoi c'est important selon moi : une base de données mal structurée finit toujours par ralentir un site. Bien la concevoir dès le départ, c'est s'éviter des migrations douloureuses plus tard.",
@@ -139,7 +139,7 @@ export const SKILLS: Skill[] = [
   {
     id: "prisma",
     label: "Prisma",
-    description: "Une base de données modélisée sans friction.",
+    description: "Le lien entre le code et la base de données.",
     details: [
       "Prisma modélise clairement la base de données de votre projet et sécurise chaque échange entre le code et vos données, pour éviter les erreurs les plus courantes.",
       "Pourquoi c'est important selon moi : vos données sont souvent ce que vous avez de plus précieux dans votre activité. Elles méritent d'être traitées avec autant de soin que le design.",
@@ -148,7 +148,7 @@ export const SKILLS: Skill[] = [
   {
     id: "figma",
     label: "Figma",
-    description: "Un design pensé et validé avant la première ligne de code.",
+    description: "Maquettes, logos et assets, avant le code.",
     details: [
       "Figma me permet de maquetter votre site, de tester les parcours et de les partager avec vous avant de développer quoi que ce soit. Vous voyez et validez le rendu final avant qu'il ne devienne du code. J'y crée aussi les assets et logos sur mesure de votre projet.",
       "Pourquoi c'est important selon moi : mieux vaut ajuster une maquette en cinq minutes qu'un site déjà développé. Ça évite les allers-retours inutiles et ça nous fait gagner du temps à tous les deux.",
@@ -157,7 +157,7 @@ export const SKILLS: Skill[] = [
   {
     id: "godot",
     label: "Godot",
-    description: "Des expériences interactives, pensées comme un jeu.",
+    description: "Le moteur de mes mini-jeux et expériences interactives.",
     details: [
       "Avec Godot, j'explore des expériences interactives plus ludiques : mini-jeux, animations pilotées par un moteur, ou touches d'interaction inattendues sur un site classique.",
       "Pourquoi c'est important selon moi : un site qui surprend agréablement se raconte. C'est souvent ce petit supplément d'âme qu'on garde en mémoire longtemps après la visite.",

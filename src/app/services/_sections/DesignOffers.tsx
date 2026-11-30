@@ -61,7 +61,7 @@ export default function DesignOffers() {
             <div className="mt-14 flex flex-col gap-6">
               <Reveal delay={0.2}>
                 <PricingCard
-                  title="Réecriture Visuelle"
+                  title="Réécriture Visuelle"
                   badge="Maquettes UX/UI"
                   price="350€"
                   note="Base de 4 pages + 50€ / page supplémentaire"

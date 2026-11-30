@@ -67,7 +67,7 @@ const servicesJsonLd = {
         itemListElement: [
           {
             "@type": "Offer",
-            name: "Réecriture Visuelle",
+            name: "Réécriture Visuelle",
             description: "Maquettes UX/UI",
             price: "350",
             priceCurrency: "EUR",

@@ -48,7 +48,7 @@ export default function Cookies() {
       <h2>En savoir plus</h2>
       <p>
         Pour plus de détails sur le traitement de vos données personnelles,
-        consultez notre{" "}
+        consultez ma{" "}
         <a href="/confidentialite">politique de confidentialité</a>.
       </p>
     </LegalLayout>

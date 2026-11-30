@@ -39,7 +39,7 @@ const steps: {
     description:
       "Une direction artistique se dessine, fidèle à votre univers et à ce qui vous rend unique.",
     details:
-      "Une direction artistique se dessine, fidèle à votre univers et à ce qui vous rend unique. Palette, typographies, ambiance visuelle : chaque choix est pensé pour que votre identité raconte une histoire cohérente, du premier coup d'œil au moindre détail. On explore plusieurs pistes, on confronte les idées, jusqu'à trouver la direction qui capture le mieux l'esprit de votre marque. Rien n'est figé trop tôt : c'est une phase de recherche où l'on teste, on affine, on élimine, jusqu'à ce que l'évidence s'impose.",
+      "Une direction artistique se dessine, fidèle à votre univers et à ce qui vous rend unique. Palette, typographies, ambiance visuelle : chaque choix est pensé pour que votre identité raconte une histoire cohérente, du premier coup d'œil au moindre détail. J'explore plusieurs pistes, je confronte les idées, jusqu'à trouver la direction qui capture le mieux l'esprit de votre marque. Rien n'est figé trop tôt : c'est une phase de recherche où je teste, j'affine, j'élimine, jusqu'à ce que l'évidence s'impose.",
     side: "left",
     icon: Lightbulb,
     positionClass: "top-[25%] right-[16%]",
@@ -49,7 +49,7 @@ const steps: {
     description:
       "Maquettes et développement prennent forme, chaque détail pensé avec soin.",
     details:
-      "Maquettes et développement prennent forme, chaque détail pensé avec soin. Les pages s'articulent, les interactions prennent vie, et votre site commence à ressembler à l'histoire qu'on avait imaginée ensemble. C'est la phase la plus longue mais aussi la plus gratifiante : on construit l'architecture, on code chaque composant, on soigne les animations et les micro-interactions qui donnent du caractère à l'ensemble. Bien sûr, vous êtes tenu informé à chaque avancée, avec des points réguliers pour ajuster le cap si besoin.",
+      "Maquettes et développement prennent forme, chaque détail pensé avec soin. Les pages s'articulent, les interactions prennent vie, et votre site commence à ressembler à l'histoire qu'on avait imaginée ensemble. C'est la phase la plus longue mais aussi la plus gratifiante : je construis l'architecture, je code chaque composant, je soigne les animations et les micro-interactions qui donnent du caractère à l'ensemble. Bien sûr, vous êtes tenu informé à chaque avancée, avec des points réguliers pour ajuster le cap si besoin.",
     side: "right",
     icon: PenTool,
     positionClass: "top-[43.5%] left-[15%] lg:top-[45%]",
@@ -59,7 +59,7 @@ const steps: {
     description:
       "Tests, retours et ajustements affinent le récit jusqu'à ce qu'il sonne juste.",
     details:
-      "Tests, retours et ajustements affinent le récit jusqu'à ce qu'il sonne juste. On vérifie chaque écran, chaque parcours, pour que l'expérience soit fluide sur tous les appareils avant de passer à l'étape finale. C'est le moment des allers-retours : vous testez, vous nous faites vos retours, et on peaufine ensemble le résultat. On vérifie aussi les performances, l'accessibilité et le référencement pour que le site soit aussi solide en coulisses qu'à l'écran.",
+      "Tests, retours et ajustements affinent le récit jusqu'à ce qu'il sonne juste. Je vérifie chaque écran, chaque parcours, pour que l'expérience soit fluide sur tous les appareils avant de passer à l'étape finale. C'est le moment des allers-retours : vous testez, vous me faites vos retours, et on peaufine ensemble le résultat. Je vérifie aussi les performances, l'accessibilité et le référencement pour que le site soit aussi solide en coulisses qu'à l'écran.",
     side: "left",
     icon: SlidersHorizontal,
     positionClass: "top-[62%] right-[44%] lg:top-[64%] lg:right-[50%]",
@@ -69,7 +69,7 @@ const steps: {
     description:
       "Votre site est mis en ligne, suivi et accompagné pour continuer à grandir.",
     details:
-      "Votre site est mis en ligne, suivi et accompagné pour continuer à grandir. Au-delà du lancement, on reste à vos côtés pour les mises à jour, les évolutions et les nouvelles envies de votre histoire. C'est un nouveau chapitre qui commence : on surveille la sécurité, on accompagne les premières visites, et on reste disponible pour faire évoluer le site au rythme de votre activité. Votre histoire ne s'arrête pas à la mise en ligne, elle continue de s'écrire avec vous.",
+      "Votre site est mis en ligne, suivi et accompagné pour continuer à grandir. Au-delà du lancement, je reste à vos côtés pour les mises à jour, les évolutions et les nouvelles envies de votre histoire. C'est un nouveau chapitre qui commence : je surveille la sécurité, j'accompagne les premières visites, et je reste disponible pour faire évoluer le site au rythme de votre activité. Votre histoire ne s'arrête pas à la mise en ligne, elle continue de s'écrire avec vous.",
     side: "right",
     icon: Rocket,
     positionClass: "top-[85.5%] left-[25%]",

@@ -41,7 +41,7 @@ export default function MaintenanceOffers() {
         <Reveal>
           <div className="mx-auto max-w-3xl text-center">
             <h2 className="text-4xl font-bold text-encre md:text-5xl">
-              Votre histoire continue de s'écrire, on reste à vos côtés
+              Votre histoire continue de s'écrire, je reste à vos côtés
             </h2>
             <p className="mt-4 text-lg text-encre/80 md:text-xl">
               Trois formules pour garder votre site à jour, sécurisé et
@@ -73,15 +73,15 @@ export default function MaintenanceOffers() {
           <Reveal delay={0.4}>
             <PricingCard
               title="Grand Malin"
-              badge="Suivi + Evolutions"
+              badge="Suivi + Évolutions"
               price="50€"
               pricePrefix=""
               note="par mois"
               features={[
-                "Tout Petit futé",
+                "Tout Petit Futé",
                 "Dépannage jusqu'à 2h par mois",
                 "Modifications de contenu basique (texte, images, couleurs)",
-                "Sécurité avancée avec audit annuelle",
+                "Sécurité avancée avec audit annuel",
               ]}
               ctaLabel="Demander un devis"
               ctaHref="/contact"

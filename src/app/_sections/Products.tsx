@@ -67,7 +67,7 @@ export default function Products() {
                 width={219}
                 height={275}
                 title="Logo et identité graphique"
-                description="Une identité pensée pour vous, clair, cohérente et mémorable qui pose les bases de votre univers."
+                description="Une identité pensée pour vous, claire, cohérente et mémorable qui pose les bases de votre univers."
                 button="Je veux un super design"
                 href="/services"
               />
@@ -77,7 +77,7 @@ export default function Products() {
                 imageSrc="/illustrations/face-fox.png"
                 width={316}
                 height={271}
-                title="Site web pensée pour vous"
+                title="Site web pensé pour vous"
                 description="Un site fluide et élégant, conçu pour raconter votre histoire, séduire vos visiteurs et faire grandir votre activité."
                 button="Je veux mon site web"
                 href="/services"

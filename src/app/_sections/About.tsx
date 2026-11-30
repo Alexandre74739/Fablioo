@@ -25,7 +25,7 @@ export default function About() {
                   commence par "il était deux fois". Une fois pour{" "}
                   <strong className="text-paper">
                     {" "}
-                    l'histoire qu'on raconte
+                    l'histoire que je raconte
                   </strong>
                   , la vôtre, celle de votre métier, de vos clients, de ce qui
                   vous rend différent.
@@ -52,7 +52,7 @@ export default function About() {
             <Reveal delay={0.6}>
               <div className="mt-10 flex flex-wrap gap-4 ">
                 <Button
-                  content="Découvrir nos récits"
+                  content="Découvrir mes récits"
                   href="/recits"
                   style="secondary"
                 />

@@ -32,7 +32,7 @@ export const metadata: Metadata = {
 export default function Home() {
   return (
     <main>
-      <Hero content="Découvrez nos services" />
+      <Hero content="Découvrez mes services" />
       <About />
       <Products />
       <Process />

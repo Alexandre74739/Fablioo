@@ -69,7 +69,7 @@ export default function Recits() {
         <HeroZoom
           title="Le récit derrière l'histoire de "
           highlight="Fablioo"
-          content="A la manière d'un récit, Fablioo se raconte : inspirations, coulisses et étapes clés, venez vite découvrir cette histoire."
+          content="À la manière d'un récit, Fablioo se raconte : inspirations, coulisses et étapes clés, venez vite découvrir cette histoire."
           quote1="La morale nue apporte de l'ennui ; le conte fait passer le précepte avec lui"
           quote2="Il faut instruire et divertir pour faire passer le message"
         />
@@ -86,7 +86,7 @@ export default function Recits() {
             title="Le point de départ"
             paragraphs={[
               "Derrière la création d'un site internet ou une identité de marque, il y a une idée : la vôtre. Une idée singulière, portée par votre vision et votre ambition, qui a grandi jusqu'à devenir une évidence qui ne demande qu'à prendre vie.",
-              "Vous n'êtes pas un client parmi d'autres. Dans ce récit, c'est vous le héros : je suis la personne qui vous accompagne, de la définition de votre idée jusqu'à sa concrétisation.",
+              "Mon rôle : vous accompagner de la définition de cette idée jusqu'à sa concrétisation, en restant votre seul interlocuteur du début à la fin.",
             ]}
             illustration={
               <Image

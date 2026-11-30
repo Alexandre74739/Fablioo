@@ -49,7 +49,7 @@ export default function Confidentialite() {
       </ul>
       <p>
         Des données techniques (adresse IP, journaux de connexion) sont par
-        ailleurs générées automatiquement par notre hébergeur à des fins de
+        ailleurs générées automatiquement par mon hébergeur à des fins de
         sécurité et de bon fonctionnement du site.
       </p>
 
@@ -96,12 +96,12 @@ export default function Confidentialite() {
         Conformément au RGPD, vous disposez d'un droit d'accès, de
         rectification, d'effacement, de limitation, d'opposition et de
         portabilité sur vos données personnelles. Pour exercer ces droits,
-        contactez-nous à perezalexandre430@gmail.com ou via le{" "}
-        <a href="/contact">formulaire de contact</a>. Nous nous engageons à
+        contactez-moi à perezalexandre430@gmail.com ou via le{" "}
+        <a href="/contact">formulaire de contact</a>. Je m'engage à
         répondre dans un délai d'un mois.
       </p>
       <p>
-        Si vous estimez, après nous avoir contactés, que vos droits ne sont pas
+        Si vous estimez, après m'avoir contacté, que vos droits ne sont pas
         respectés, vous pouvez adresser une réclamation à la Commission
         Nationale de l'Informatique et des Libertés (CNIL) :{" "}
         <a href="https://www.cnil.fr" target="_blank" rel="noreferrer">
@@ -120,13 +120,13 @@ export default function Confidentialite() {
       <h2>Cookies</h2>
       <p>
         Le fonctionnement des cookies et traceurs utilisés sur ce site est
-        détaillé dans notre <a href="/cookies">politique de cookies</a>.
+        détaillé dans ma <a href="/cookies">politique de cookies</a>.
       </p>
 
       <h2>Mineurs</h2>
       <p>
-        Ce site n'est pas destiné aux personnes de moins de 15 ans. Nous ne
-        collectons pas sciemment de données concernant des mineurs sans le
+        Ce site n'est pas destiné aux personnes de moins de 15 ans. Je ne
+        collecte pas sciemment de données concernant des mineurs sans le
         consentement de leurs représentants légaux.
       </p>
 
