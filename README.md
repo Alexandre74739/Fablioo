@@ -28,6 +28,7 @@ DATABASE_URL=postgresql://...
 RESEND_API_KEY=...
 RESEND_FROM_EMAIL="Fablioo <contact@exemple.com>"   # optionnel
 RESEND_TO_EMAIL=destinataire@exemple.com             # optionnel
+GITHUB_TOKEN=github_pat_...                          # optionnel, calendrier de contributions (/portfolio)
 GOOGLE_SITE_VERIFICATION=...                          # optionnel, code Google Search Console (balise meta)
 ```
 

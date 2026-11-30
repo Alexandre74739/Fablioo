@@ -5,6 +5,7 @@ import {
   getProjectsCount,
   PROJECTS_PAGE_SIZE,
 } from "@/lib/projects";
+import GithubActivity from "./GithubActivity";
 import ProjectsGrid from "./ProjectsGrid";
 
 interface ClientProjectsProps {
@@ -36,6 +37,8 @@ export default async function ClientProjects({ page }: ClientProjectsProps) {
             </p>
           </div>
         </Reveal>
+
+        <GithubActivity />
 
         <ProjectsGrid projects={projects} />
 
