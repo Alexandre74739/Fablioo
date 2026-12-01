@@ -21,6 +21,7 @@ model Project {
   details     String
   tech        String[]
   image       String
+  cardImage   String?            @map("card_image")
   siteUrl     String             @map("site_url")
   createdAt   DateTime           @default(now()) @map("created_at")
   caseStudy   SpecifiqueProject?
@@ -40,6 +41,7 @@ model SpecifiqueProject {
   avant         String[]
   apres         String[]
   illustrations String[]
+  video         String?
 
   @@map("SpecifiqueProject")
 }

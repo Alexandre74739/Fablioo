@@ -7,19 +7,36 @@ import FloatingBlob from "@/_components/animations/FloatingBlob";
 import NavButton from "@/_components/ui/NavButton";
 import Lightbox from "@/_components/ui/modals/Lightbox";
 
+type Media =
+  | { type: "video"; src: string }
+  | { type: "image"; src: string; imageIndex: number };
+
 interface ProjectGalleryProps {
   images: string[];
   alt: string;
+  video?: string | null;
 }
 
-export default function ProjectGallery({ images, alt }: ProjectGalleryProps) {
+export default function ProjectGallery({
+  images,
+  alt,
+  video,
+}: ProjectGalleryProps) {
   const trackRef = useRef<HTMLDivElement>(null);
   const [openIndex, setOpenIndex] = useState<number | null>(null);
   const closeLightbox = useCallback(() => setOpenIndex(null), []);
-  const looping = images.length > 1;
+  const media: Media[] = [
+    ...(video ? [{ type: "video" as const, src: video }] : []),
+    ...images.map((src, imageIndex) => ({
+      type: "image" as const,
+      src,
+      imageIndex,
+    })),
+  ];
+  const looping = media.length > 1;
   const slides = looping
-    ? [images[images.length - 1], ...images, images[0]]
-    : images;
+    ? [media[media.length - 1], ...media, media[0]]
+    : media;
 
   useEffect(() => {
     if (!looping) return;
@@ -43,9 +60,14 @@ export default function ProjectGallery({ images, alt }: ProjectGalleryProps) {
         const slide = track.querySelector<HTMLElement>("[data-gallery-slide]");
         const amount = slide ? slide.offsetWidth + 20 : track.clientWidth;
         const index = Math.round(track.scrollLeft / amount);
+        const trackLeft = track.getBoundingClientRect().left;
+        track.querySelectorAll("video").forEach((videoEl) => {
+          if (Math.abs(videoEl.getBoundingClientRect().left - trackLeft) > 10)
+            videoEl.pause();
+        });
 
         if (index === 0) {
-          track.scrollLeft = images.length * amount;
+          track.scrollLeft = media.length * amount;
         } else if (index === slides.length - 1) {
           track.scrollLeft = amount;
         }
@@ -57,7 +79,7 @@ export default function ProjectGallery({ images, alt }: ProjectGalleryProps) {
       track.removeEventListener("scroll", handleScroll);
       clearTimeout(settleTimeout);
     };
-  }, [looping, images.length, slides.length]);
+  }, [looping, media.length, slides.length]);
 
   function goToPrevious() {
     const track = trackRef.current;
@@ -95,12 +117,14 @@ export default function ProjectGallery({ images, alt }: ProjectGalleryProps) {
       />
 
       <div className="container relative z-10 mx-auto flex max-w-6xl flex-col gap-14 px-4">
-        {images.length > 0 && (
+        {media.length > 0 && (
           <Reveal>
             <div className="flex items-end justify-between gap-4">
               <div>
                 <h2 className="text-4xl font-bold text-encre md:text-5xl">
-                  Images du projet
+                  {video
+                    ? "Le projet en action"
+                    : "Images du projet"}
                 </h2>
                 <p className="mt-4 max-w-2xl text-lg text-encre/80 md:text-xl">
                   Le résultat final du projet, présenté sous différents angles :
@@ -109,17 +133,17 @@ export default function ProjectGallery({ images, alt }: ProjectGalleryProps) {
                 </p>
               </div>
 
-              {images.length > 1 && (
+              {media.length > 1 && (
                 <div className="hidden shrink-0 gap-2 md:flex">
                   <NavButton
                     direction="previous"
                     onClick={goToPrevious}
-                    label="Voir l'image précédente"
+                    label="Voir le média précédent"
                   />
                   <NavButton
                     direction="next"
                     onClick={goToNext}
-                    label="Voir l'image suivante"
+                    label="Voir le média suivant"
                   />
                 </div>
               )}
@@ -129,42 +153,56 @@ export default function ProjectGallery({ images, alt }: ProjectGalleryProps) {
               ref={trackRef}
               className="no-scrollbar mt-6 flex snap-x snap-mandatory gap-5 overflow-x-auto pb-2"
             >
-              {slides.map((src, i) => (
-                <button
-                  type="button"
-                  key={`${src}-${i}`}
-                  data-gallery-slide
-                  onClick={() =>
-                    setOpenIndex(
-                      looping ? (i - 1 + images.length) % images.length : i,
-                    )
-                  }
-                  aria-label="Agrandir l'image"
-                  className="relative aspect-video w-full shrink-0 cursor-zoom-in snap-center overflow-hidden rounded-2xl bg-sand/40 shadow-lg"
-                >
-                  <Image
-                    src={src}
-                    alt={alt}
-                    fill
-                    sizes="(min-width: 1024px) 1152px, 100vw"
-                    quality={90}
-                    className="object-contain"
-                  />
-                </button>
-              ))}
+              {slides.map((item, i) =>
+                item.type === "video" ? (
+                  <div
+                    key={`${item.src}-${i}`}
+                    data-gallery-slide
+                    className="aspect-video w-full shrink-0 snap-center overflow-hidden rounded-2xl bg-encre shadow-lg"
+                  >
+                    <video
+                      src={item.src}
+                      controls
+                      playsInline
+                      preload="metadata"
+                      className="h-full w-full"
+                    >
+                      Votre navigateur ne peut pas lire cette vidéo.
+                    </video>
+                  </div>
+                ) : (
+                  <button
+                    type="button"
+                    key={`${item.src}-${i}`}
+                    data-gallery-slide
+                    onClick={() => setOpenIndex(item.imageIndex)}
+                    aria-label="Agrandir l'image"
+                    className="relative aspect-video w-full shrink-0 cursor-zoom-in snap-center overflow-hidden rounded-2xl bg-[color-mix(in_srgb,var(--color-sand)_40%,var(--color-paper))] shadow-lg"
+                  >
+                    <Image
+                      src={item.src}
+                      alt={alt}
+                      fill
+                      sizes="(min-width: 1024px) 1152px, 100vw"
+                      quality={90}
+                      className="object-contain"
+                    />
+                  </button>
+                ),
+              )}
             </div>
 
-            {images.length > 1 && (
+            {media.length > 1 && (
               <div className="mt-6 flex justify-center gap-2 md:hidden">
                 <NavButton
                   direction="previous"
                   onClick={goToPrevious}
-                  label="Voir l'image précédente"
+                  label="Voir le média précédent"
                 />
                 <NavButton
                   direction="next"
                   onClick={goToNext}
-                  label="Voir l'image suivante"
+                  label="Voir le média suivant"
                 />
               </div>
             )}

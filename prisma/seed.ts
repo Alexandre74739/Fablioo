@@ -45,6 +45,21 @@ const projects: Prisma.ProjectUncheckedCreateInput[] = [
     siteUrl: "https://ticawa.vercel.app/",
     createdAt: new Date("2026-09-30T22:00:00.000Z"),
   },
+  {
+    id: 4,
+    slug: "cat-phishing",
+    title: "Cat-phishing",
+    tag: "Jeu de cartes et application web",
+    description:
+      "Un jeu de cartes d'ambiance sur la cybersécurité, où des chats se refilent un virus autour de la table, et une application avec 100 puzzles de code pour s'initier à l'algorithmique en guidant un chat en cubes.",
+    details:
+      "Cat-phishing est né d'un défi d'école : inventer un jeu entièrement en anglais pour l'English Game de My Digital School. À trois, on voulait un jeu dont on ressort avec une seule envie, rejouer : des parties de cartes nerveuses où des chats se refilent un virus, et une application posée au centre de la table qui fait office de maître du jeu. Lina Fil a dessiné les cartes et toute la direction artistique, Sabry Cheribet a porté le marketing et écrit les règles avec moi, et je me suis chargé du site, de l'application, de la vidéo de présentation et des deux affiches. Pour la présentation du concours, j'ai même glissé dans l'application un moyen de « pirater » l'écran en direct, comme dans la vidéo. C'est tout fiers qu'on a terminé dans le top 5 national du concours.",
+    tech: ["Next.js", "Tailwind CSS", "React Three Fiber", "Motion", "MongoDB", "PWA"],
+    image: "https://pdwdmf7lgeoiai9c.public.blob.vercel-storage.com/cat-phishing/cover-static.png",
+    cardImage: "https://pdwdmf7lgeoiai9c.public.blob.vercel-storage.com/cat-phishing/cover.webp",
+    siteUrl: "https://cat-phishing.vercel.app/",
+    createdAt: new Date("2026-11-25T23:00:00.000Z"),
+  },
 ];
 
 const specifiqueProjects: Prisma.SpecifiqueProjectUncheckedCreateInput[] = [
@@ -140,6 +155,42 @@ const specifiqueProjects: Prisma.SpecifiqueProjectUncheckedCreateInput[] = [
       "https://pdwdmf7lgeoiai9c.public.blob.vercel-storage.com/ticawa/illustration4.png",
       "https://pdwdmf7lgeoiai9c.public.blob.vercel-storage.com/ticawa/illustration5.png",
     ],
+  },
+  {
+    id: 4,
+    projectId: 4,
+    contexte:
+      "Tout a commencé avec l'English Game, le concours national de My Digital School : un jeu à créer de A à Z, en anglais du premier mot de la règle au dernier bouton de l'application. Avec Lina et Sabry, on a choisi deux sujets qu'on croise sans toujours les comprendre. Pour le jeu de cartes, la cybersécurité : plutôt qu'un quiz de plus, on a caché le phishing et les cybermenaces dans des chats. Pour l'application, l'algorithmique : la logique qui se cache derrière chaque programme. Chaque famille de chats fait un clin d'œil à un hacker célèbre, comme Meownymous pour Anonymous, et chaque carte action porte le nom d'une attaque ou d'une défense, comme le Furr-wall pour le pare-feu ou le Paws-word pour le mot de passe.",
+    objectifs:
+      "Un seul objectif, mais exigeant : rendre le jeu de cartes comme l'application les plus fun et les plus addictifs possible. Autour de la table, des parties de 15 minutes, de 3 à 6 joueurs : on appelle une famille de chats, le plus rapide pose sa carte, et pendant ce temps la bombe Cat-ware passe de joueur en joueur sur l'application, jusqu'à exploser sur l'un d'eux. Sur l'écran, une deuxième aventure pour s'initier à l'algorithmique : 100 puzzles de code répartis en 10 parcours, où l'on assemble des blocs façon Scratch (avancer, tourner, répéter, vérifier) pour guider un chat en cubes jusqu'au trésor, en sautant par-dessus la lave et en esquivant les virus. Chaque étoile gagnée débloque des tenues pour personnaliser son chat dans l'espace Cosplay. En cours de route, on a aussi fait des choix pour rendre le jeu accessible au plus grand nombre : il s'ouvre d'un simple QR code et s'installe depuis le navigateur, sans passer par un store.",
+    cibles:
+      "Les joueurs dès 12 ans, en famille, entre amis ou en classe, sans avoir besoin de s'y connaître en cybersécurité ni de savoir coder. Et tous ceux qui cherchent un support pour aborder ces sujets autrement : animateurs, enseignants ou parents.",
+    contraintes:
+      "La vraie contrainte était humaine : le jeu devait être accessible et surtout réellement utilisable par des personnes TDAH. Il a été testé par deux d'entre elles, qui n'aimaient pourtant ni le développement ni l'algorithmique, et qui l'ont validé. Autre défi : le jeu physique et l'application devaient former un seul et même jeu. L'application ne remplace pas les cartes, elle arbitre la partie (qui tient la bombe, qui joue, qui saute) sur un unique téléphone partagé par toute la table. Enfin, pensé à 100 % en anglais pour le concours, le jeu a ensuite été traduit en français pour pouvoir le faire jouer partout.",
+    resultats:
+      "Cat-phishing a terminé dans le top 5 national de l'English Game. Avant même son lancement, une première version a été testée le 21 novembre 2026 à la maison de quartier Paul Bert, à Saint-Martin-d'Hères : les parents ont parlé d'un jeu très addictif, qui fait travailler la mémoire. À l'école, les testeurs ont été conquis, autant par les parties de cartes que par le mode code, jugé aussi éducatif qu'addictif. Mon responsable pédagogique a même passé la semaine, de son plein gré, à venir à bout des niveaux. Et l'histoire continue : après le concours, j'ai ajouté l'impression des cartes directement depuis l'application, et le jeu va devenir le support de mes animations jeux vidéo à la maison de quartier Paul Bert, et Sabry et moi préparons notre candidature au concours national de prototypes de jeux de société du réseau des Crous.",
+    avant: [
+      "La cybersécurité, un sujet qu'on évite parce qu'il fait peur ou qu'il ennuie.",
+      "Des notions comme le pare-feu ou le logiciel espion, abstraites pour la plupart des gens.",
+      "L'algorithmique, souvent réservée à ceux qui osent déjà se lancer dans le code.",
+    ],
+    apres: [
+      "Un jeu de cartes de 15 minutes où chaque chat incarne une vraie cybermenace.",
+      "Une application qui arbitre la partie sur un seul téléphone, à ouvrir d'un QR code.",
+      "100 puzzles en 3D pour s'initier à l'algorithmique : séquences, boucles et conditions.",
+      "Un top 5 national à l'English Game, et des testeurs qui en redemandent.",
+    ],
+    illustrations: [
+      "https://pdwdmf7lgeoiai9c.public.blob.vercel-storage.com/cat-phishing/illustration1.png",
+      "https://pdwdmf7lgeoiai9c.public.blob.vercel-storage.com/cat-phishing/illustration2.png",
+      "https://pdwdmf7lgeoiai9c.public.blob.vercel-storage.com/cat-phishing/home-hero.png",
+      "https://pdwdmf7lgeoiai9c.public.blob.vercel-storage.com/cat-phishing/home-virus.png",
+      "https://pdwdmf7lgeoiai9c.public.blob.vercel-storage.com/cat-phishing/home-cards.png",
+      "https://pdwdmf7lgeoiai9c.public.blob.vercel-storage.com/cat-phishing/cosplay-unlocked.png",
+      "https://pdwdmf7lgeoiai9c.public.blob.vercel-storage.com/cat-phishing/flyer.png",
+      "https://pdwdmf7lgeoiai9c.public.blob.vercel-storage.com/cat-phishing/poster.png",
+    ],
+    video: "https://pdwdmf7lgeoiai9c.public.blob.vercel-storage.com/cat-phishing/hack.mp4",
   },
 ];
 

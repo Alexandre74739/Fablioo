@@ -25,7 +25,7 @@ export default function ProjectsGrid({ projects }: ProjectsGridProps) {
         >
           <ProjectCard
             slug={project.slug}
-            image={project.image}
+            image={project.cardImage ?? project.image}
             tag={project.tag}
             title={project.title}
             description={project.description}

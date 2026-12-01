@@ -69,6 +69,7 @@ export default async function ProjectPage({ params }: ProjectPageProps) {
         <ProjectGallery
           images={project.caseStudy?.illustrations ?? []}
           alt={project.title}
+          video={project.caseStudy?.video}
         />
       </main>
     </div>
