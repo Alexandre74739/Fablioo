@@ -44,7 +44,7 @@ export default async function GithubActivity() {
               className="group inline-flex items-center gap-2 rounded-md text-rosewood transition-colors duration-300 hover:text-prune focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-rosewood"
             >
               <GithubIcon
-                className="h-4.5 w-4.5 shrink-0 transition-transform duration-300 ease-out group-hover:-translate-y-0.5 group-hover:-rotate-[18deg] group-hover:scale-125 group-focus-visible:-rotate-[18deg] group-focus-visible:scale-125"
+                className="h-4.5 w-4.5 shrink-0"
                 aria-hidden="true"
               />
               <span className="link-underline group-hover:after:origin-left group-hover:after:[transform:scaleX(1)] group-focus-visible:after:[transform:scaleX(1)]">
