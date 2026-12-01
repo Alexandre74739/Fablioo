@@ -24,8 +24,7 @@ export default function Skills() {
           </h2>
           <p className="mt-4 text-lg text-paper/80 md:text-xl">
             Du design à la création de site web sur mesure en passant par la
-            maintenance, ces outils et technologies donnent vie à votre projet,
-            du premier croquis à la mise en ligne.
+            maintenance, ces outils et technologies donnent vie à vos envies.
           </p>
         </Reveal>
 

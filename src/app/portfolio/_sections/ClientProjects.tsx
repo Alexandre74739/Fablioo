@@ -29,11 +29,13 @@ export default async function ClientProjects({ page }: ClientProjectsProps) {
         <Reveal delay={0.2}>
           <div className="mx-auto max-w-3xl text-center">
             <h2 className="text-4xl font-bold md:text-5xl">
-              Des projets digitaux  qui prennent vie
+              Des sites, des applications et des jeux qui prennent vie
             </h2>
             <p className="mt-4 text-lg md:text-xl">
-              Une sélection de projets imaginés pour mes clients, du
-              premier échange à la mise en production.
+              Certains sont nés pour un client, d'autres d'une envie
+              personnelle. Sites vitrines, applications web ou jeux pour
+              sensibiliser : à chaque fois, c'est moi qui m'occupe de tout, du
+              design à la mise en ligne, ici à Grenoble.
             </p>
           </div>
         </Reveal>
