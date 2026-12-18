@@ -60,6 +60,20 @@ const projects: Prisma.ProjectUncheckedCreateInput[] = [
     siteUrl: "https://cat-phishing.vercel.app/",
     createdAt: new Date("2026-11-25T23:00:00.000Z"),
   },
+  {
+    id: 5,
+    slug: "brain-twist-jam",
+    title: "Brain Twist Jam",
+    tag: "Site d'une game jam inter-écoles",
+    description:
+      "La game jam inter-écoles de Grenoble : deux semaines pour créer un jeu vidéo, seul ou à quatre, avec un thème révélé au lancement et trois twists qui viennent bousculer les projets en cours de route.",
+    details:
+      "Brain Twist Jam, c'est la game jam que j'organise avec Sabry Cheribet, avec le soutien de My Digital School Grenoble, pour réunir les écoles de l'agglomération autour d'un même défi : créer un jeu vidéo en deux semaines. J'en ai conçu toute l'identité, du logo en spirale dessiné à la main jusqu'à une charte graphique complète, puis le site qui fait vivre l'événement : préinscriptions seul ou en équipe, planning, actus, pages équipes, vitrine des jeux rendus sur itch.io et palmarès, avec un espace d'administration pour l'équipe d'organisation et le jury. Pour lancer la communication, j'ai aussi réalisé le teaser vidéo, filmé directement à partir des pages du site.",
+    tech: ["Symfony", "Twig", "Tailwind CSS", "Stimulus", "PostgreSQL", "Vercel"],
+    image: "https://pdwdmf7lgeoiai9c.public.blob.vercel-storage.com/brain-twist-jam/hero.png",
+    siteUrl: "https://brain-twist-jam.vercel.app/",
+    createdAt: new Date("2026-12-17T23:00:00.000Z"),
+  },
 ];
 
 const specifiqueProjects: Prisma.SpecifiqueProjectUncheckedCreateInput[] = [
@@ -191,6 +205,42 @@ const specifiqueProjects: Prisma.SpecifiqueProjectUncheckedCreateInput[] = [
       "https://pdwdmf7lgeoiai9c.public.blob.vercel-storage.com/cat-phishing/poster.png",
     ],
     video: "https://pdwdmf7lgeoiai9c.public.blob.vercel-storage.com/cat-phishing/hack.mp4",
+  },
+  {
+    id: 5,
+    projectId: 5,
+    contexte:
+      "Tout est parti d'une déception. En B2, My Digital School a organisé une game jam entre ses 17 campus, et notre équipe n'a pas été qualifiée. Plutôt que d'en rester là, avec Sabry Cheribet, on a eu envie de prolonger l'aventure à notre façon, en approfondissant tout ce qu'on avait appris pendant ce concours. À Grenoble, les écoles du numérique forment chacune des développeurs, des designers ou des profils marketing, mais leurs étudiants ont rarement l'occasion de créer ensemble. La Brain Twist Jam veut leur offrir ce terrain de jeu, ouvert aussi à ceux qui ne sont pas étudiants. My Digital School Grenoble nous soutient et accueille sur place ceux qui préfèrent ne pas travailler de chez eux, et cinq écoles se sont jointes à l'aventure : My Digital School, Studio M, Pigier, MBway et IPAC Bachelor Factory. Le nom résume le concept : « Brain » pour les idées, « Twist » pour le retournement de situation, puisque les règles changent pendant que les équipes créent.",
+    objectifs:
+      "On voulait monter un projet utile à tout le monde : les étudiants repartent avec un vrai projet concret à montrer, les entreprises partenaires se font connaître et repèrent leurs futures recrues, et tout ça dans la bonne humeur. Le site, lui, devait d'abord donner envie de s'inscrire, puis accompagner chaque participant du premier clic jusqu'au podium. On s'y inscrit seul, à plusieurs ou en cherchant encore son équipe, et un simple code d'invitation suffit pour rejoindre ses coéquipiers. Le jour J, le thème apparaît tout seul, puis les trois twists tombent au fil de la jam, en même temps sur le site et sur le Discord. Pendant ces deux semaines, chacun suit le planning, lit les actus et découvre les autres équipes. Une fois déposés sur itch.io, les jeux arrivent directement dans une vitrine où tout le monde peut jouer, commenter et réagir, avant que le jury ne désigne le podium et ses cinq badges. Côté coulisses, un espace d'administration nous permet de gérer les inscrits, les équipes, le jury, les partenaires et les dates de chaque édition, pour que le site revienne chaque année.",
+    cibles:
+      "Les étudiants de l'agglomération grenobloise, de 18 à 25 ans pour la plupart, mais aussi les salariés, freelances, autodidactes ou simples curieux : la jam est ouverte à tous. Trois profils y sont attendus au même niveau, le développement, le design et le marketing, et un débutant doit s'y sentir aussi bienvenu qu'un développeur confirmé.",
+    contraintes:
+      "Le budget était nul : tout le site tourne sur des offres gratuites, de l'hébergement Vercel à la base de données Neon, avec un stockage des documents d'équipe dimensionné pour tenir jusqu'à 400 équipes sans payer. L'identité devait aussi rester une variation de la charte My Digital School sans la remplacer : j'ai repris ses couleurs de filières, qui tombent pile sur les trois profils de la jam, et vérifié chaque association de couleurs selon les règles d'accessibilité WCAG. Comme la date officielle n'est pas encore fixée, chaque phase de la jam se règle depuis l'administration plutôt que d'être écrite en dur. Enfin, un site ne suffit pas à remplir une game jam : il a fallu tout un travail de communication autour du projet pour convaincre des écoles et des entreprises de nous soutenir, et pour donner envie aux participants de nous rejoindre.",
+    resultats:
+      "Le site est en ligne et les préinscriptions sont ouvertes pour l'édition 2027. Ce qu'il change surtout, c'est que des étudiants de cinq écoles qui se croisent rarement ont enfin un endroit pour se rencontrer et créer ensemble, quel que soit leur profil. Les débutants y trouvent une équipe et un cadre rassurant, les plus aguerris un vrai défi, et les entreprises une occasion de voir des talents à l'œuvre. Et pour nous, toute l'organisation tient dans un seul outil, prêt à resservir l'année prochaine. Rendez-vous au printemps 2027 pour découvrir le thème.",
+    avant: [
+      "Des écoles grenobloises qui forment aux métiers du jeu vidéo, chacune de son côté.",
+      "Des étudiants dev, design et marketing qui ont rarement l'occasion de créer ensemble.",
+      "Aucune identité, aucun site, aucun outil pour organiser un événement de cette taille.",
+    ],
+    apres: [
+      "Une game jam inter-écoles soutenue par cinq écoles grenobloises.",
+      "Des étudiants dev, design et marketing réunis dans les mêmes équipes.",
+      "Un site qui accompagne chaque participant, de la préinscription au podium.",
+      "Des entreprises partenaires qui repèrent des talents en pleine création.",
+    ],
+    illustrations: [
+      "https://pdwdmf7lgeoiai9c.public.blob.vercel-storage.com/brain-twist-jam/hero.png",
+      "https://pdwdmf7lgeoiai9c.public.blob.vercel-storage.com/brain-twist-jam/logos.png",
+      "https://pdwdmf7lgeoiai9c.public.blob.vercel-storage.com/brain-twist-jam/profils.png",
+      "https://pdwdmf7lgeoiai9c.public.blob.vercel-storage.com/brain-twist-jam/deroule.png",
+      "https://pdwdmf7lgeoiai9c.public.blob.vercel-storage.com/brain-twist-jam/ecoles.png",
+      "https://pdwdmf7lgeoiai9c.public.blob.vercel-storage.com/brain-twist-jam/compte-a-rebours.png",
+      "https://pdwdmf7lgeoiai9c.public.blob.vercel-storage.com/brain-twist-jam/podium.png",
+      "https://pdwdmf7lgeoiai9c.public.blob.vercel-storage.com/brain-twist-jam/badges.png",
+    ],
+    video: "https://pdwdmf7lgeoiai9c.public.blob.vercel-storage.com/brain-twist-jam/teaser.mp4",
   },
 ];
 
