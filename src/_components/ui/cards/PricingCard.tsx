@@ -65,7 +65,9 @@ export default function PricingCard({
           </span>
 
           <div className="mt-4 ml-6 flex flex-col">
-            <span className="text-sm text-encre/60">{pricePrefix}</span>
+            {pricePrefix && (
+              <span className="text-sm text-encre/60">{pricePrefix}</span>
+            )}
             <span className="text-4xl font-bold text-rosewood md:text-5xl">
               {price}
             </span>

@@ -83,6 +83,7 @@ export default function WebOffers() {
                 title="Chemin Tracé"
                 badge="Site custom Next.js"
                 price="800€"
+                note="Base de 4 pages + 50€ / page supplémentaire"
                 features={[
                   "Site custom Next.js",
                   "Design sur mesure",
@@ -115,7 +116,8 @@ export default function WebOffers() {
               <PricingCard
                 title="Grande Meute"
                 badge="Projet sur mesure"
-                price="1 500€"
+                price="Sur devis"
+                pricePrefix=""
                 features={[
                   "Tout Traces de Meute",
                   "Une fonctionnalité avancée au choix : espace membres, inscriptions en ligne, paiement, réservation...",

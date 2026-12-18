@@ -55,9 +55,7 @@ const servicesJsonLd = {
           {
             "@type": "Offer",
             name: "Grande Meute",
-            description: "Projet sur mesure",
-            price: "1500",
-            priceCurrency: "EUR",
+            description: "Projet sur mesure, sur devis",
           },
         ],
       },

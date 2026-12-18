@@ -98,7 +98,7 @@ export default function DesignOffers() {
                   badge="Maquettes + Identité"
                   price="Sur devis"
                   pricePrefix=""
-                  note="Base Formule 1 ou 2 selon technologie"
+                  note="Tarif selon la technologie"
                   features={[
                     "Reprise d'un site existant : audit express",
                     "Nouvelles maquettes et redesign",
